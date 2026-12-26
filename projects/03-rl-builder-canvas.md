@@ -57,7 +57,7 @@ When you deploy for real from the canvas, the run can be saved to the **Experime
 2. what you expect and why,
 3. which score decides, what it is compared with, and by how much it must win.
 
-These are saved before the run, so the result cannot move the bar. When the run ends, the canvas reads the score from the results, puts it next to the comparison and marks the round "win" or "not a win". You then write what you decided.
+These are saved before the run, so you decide what counts as a win before you see the score. When the run ends, the canvas reads the score from the results, puts it next to the comparison and marks the round "win" or "not a win". You then write what you decided.
 
 ![The experiment form, filled in before a deploy](../images/canvas-experiment-form.png)
 
